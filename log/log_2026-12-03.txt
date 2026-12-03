@@ -122,3 +122,33 @@ Current Version:
 
 207
 1. *rho-cross* ⲁⲛⲟⲕ ⲁⲣⲁ
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-03T17:11:32 oCrum_206-214_2026-12-03.txt
+206: layout=wysiwyg, lines=11
+207: layout=wysiwyg, lines=11
+208: layout=wysiwyg, lines=9
+209: layout=wysiwyg, lines=12
+210: layout=wysiwyg, lines=9
+211: layout=wysiwyg, lines=7
+212: layout=wysiwyg, lines=12
+213: layout=wysiwyg, lines=12
+214: layout=wysiwyg, lines=12
+206
+1. ϯ ⲁⲛⲟⲕ ⲁⲡⲁ ⲃⲓⲕ
+2. ⲧⲱⲣ ⲉⲧⲥϩⲁⲓ ⲛⲓⲁⲕⲱⲃ ⲛⲕⲟ.1ⲗ.2ⲥ̣
+3. ϫⲉ[ϯ]ⲉⲡⲓⲧⲣⲟⲡⲉ ⲛⲁⲕ ⲉⲧⲣⲉⲕϫⲱ ⲧⲥⲓⲱϩ̣░
+4. ⲛⲫ̣ⲟ̣ⲓ ⲛⲛⲉⲡⲟⲛⲩⲭⲟⲥ ⲛⲁⲓ ⲛϭϯ ⲡ̣ⲥϩⲱ
+5. ⲧⲉ ⲛⲁⲓ ⲛⲡⲁⲱⲛⲉ ⲉ̣ⲧ̣ⲉ ⲉϥϭⲙⲧⲟⲩϭⲟⲥ
+6. ⲛⲁⲣⲧⲟϥ ⲛⲥⲟⲩⲟ ⲛⲉⲛⲧⲙⲁϫⲉ ⲛⲡⲥⲉⲕⲉ
+7. ⲡⲣⲉⲥ̣ⲃ⸗ ⲛⲧⲉⲕⲗⲏⲥⲓⲁ ⲛⲧⲣⲕⲱⲧ ⲛⲧⲁ.1ⲧⲟⲩ
+8. ⲉⲡⲉⲕⲏⲓ ⲁⲛⲟⲕ ⲇⲉ ⲱϩⲧ ⲉⲓ̣ⲥ̣ ⲡⲗⲟⲅⲟⲥ
+9. ⲛⲧⲟⲧⲕ ⲉⲧ̣ⲕ.1 ⲕϫⲛⲟⲩⲕ ϣⲁ̣ⲡ[ⲁ]ⲟ̣ⲛⲉ
+10. ⲕⲁ̣.1 (ⲣ( )) (ⲁ̣ⲛ̣ⲧⲓⲗⲟⲅⲓ( )) ⲁⲡⲁ ⲃⲓⲕⲧⲱⲣ
+11. ⲥ̣ⲧⲟⲓ̣ⲭ̣ⲉⲓ ⲙⲟⲓ *stauros*
+
+207
+1. *rho-cross* ⲁⲛⲟⲕ ⲁⲣⲁ

@@ -60,3 +60,35 @@ v.
 13. ⲛ ? ? ? ░
 14. ⲉⲛϩⲏⲧϥ ⲁⲩⲱ ⲉⲓⲥ ⲡϣⲁⲉ ⲙ░
 15. ⲁϥϩⲱⲛ 
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-03T16:36:53 oCrum_215-219_2026-12-03.txt
+Unidentified opening text retained; no edition number was invented.
+[unidentified opening text]: layout=wysiwyg, lines=9
+215: layout=wysiwyg, lines=12
+216: layout=wysiwyg, lines=14
+217: layout=wysiwyg, lines=12
+218: layout=wysiwyg, lines=30
+219: layout=wysiwyg, lines=16
+1. ⲧⲥⲁⲕⲓⲁ ⲧⲛⲛⲟⲟⲩ ⲟⲩ
+2. ⲁ ϫⲉⲧⲉⲭⲣⲓⲁⲧⲉ ⲛⲧⲁⲃ
+3. ⲱⲕ ⲛⲣⲁⲥⲧⲉ ⲉϣϫⲉ
+4. ⲟⲩⲁⲧⲉ̣ ⲧⲛⲛⲟⲟⲩ ⲉⲧⲡⲟⲗ
+5. ⲓⲥ ϫⲟⲟⲩ ⲛⲁⲓ ⲛⲧⲟⲟⲧϥ
+6. ⲙⲡⲓⲕⲟⲩⲓ ⲟⲩϫⲁⲓ ⲛⲉⲛ̣░
+7. ⲙⲉⲣⲁⲧⲉ ⲧⲁⲁⲥ ⲛⲛⲉⲛⲥⲛⲏⲩ ⲡⲣ
+8. [ⲉ]ⲥⲃ░ ⲙⲛⲁⲡⲁ ⲓⲁⲕⲱⲃ ϩⲓⲧⲛⲡ
+9. ⲉⲧⲣⲟⲥ (ⲡⲇⲓⲁⲕ( )) ⲡⲉⲧⲛⲥⲟⲛ
+
+215
+1. *rho-cross* ⲁⲛⲟⲕ ⲡⲁⲡⲛⲟⲩⲧⲉ ⲡϣⲏ
+2. ⲛⲅⲉⲱⲣⲅⲓⲟⲥ ⲙⲡⲁⲩⲗⲟⲥ ⲙ
+3. ⲟⲩϩⲟⲟⲣ ⲙⲛⲡⲁⲧⲉⲣⲙⲟⲩⲧ░
+4. ⲙⲡⲃⲗⲗⲉ ⲛϩⲱⲡ ⲙⲛⲡⲥ
+5. ⲏⲥ ⲡϣⲏⲣⲉ ⲙⲡⲁⲡⲛⲟⲩⲧⲉ
+6. ⲛϣⲁⲓ ⲉⲛϩⲟⲙⲟⲗⲟⲅⲉⲓ ⲛϯϩⲉ
+7. ⲙⲡⲛⲟⲩⲧⲉ ⲡⲡⲁnⲧⲱⲕⲣⲁⲧⲱⲣ
+8. ϫⲉⲁⲕⲩⲣⲓⲕⲟⲥ ϩ

@@ -29,3 +29,34 @@ Edition number jumps from 130 to 132; no missing heading was invented.
 3. *stauros* *stauros* *stauros*
 4. ░ⲉⲓⲙⲏⲣⲟⲥ ⲛⲏⲓ ⲛⲁⲃⲣⲁ
 5. ░ⲕⲁⲫⲟ︤ⲩ
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-03T15:54:01 oCrum_198-205_2026-12-03.txt
+198: layout=wysiwyg, lines=19
+199: layout=wysiwyg, lines=9
+200: layout=wysiwyg, lines=15
+201: layout=wysiwyg, lines=4
+202: layout=wysiwyg, lines=10
+203: layout=wysiwyg, lines=12
+204: layout=wysiwyg, lines=11
+205: layout=wysiwyg, lines=12
+198
+1. ⲛ[ϣⲟ]ⲣⲡ ⲙⲉⲛ ϯⲁⲥⲡⲁⲍⲉ
+2. ⲛⲧⲉⲧⲛⲙⲛⲧⲉⲓⲱⲧ ⲡϫⲟⲉⲓⲥ ⲅⲁⲣ
+3. ⲥⲟⲩⲛ ϫⲉⲁⲓϫⲛⲉ ϩⲁϩ ⲛⲣⲱⲙⲉ
+4. ⲡⲉϫⲉⲩ ϫⲉⲙⲛⲧⲏⲛⲣⲧⲟⲃ (ⲉⲫⲟⲗⲟⲕ( )) ⲛⲁ
+5. ⲁⲗⲗⲁ ⲁⲓϭⲛⲟⲩϣⲃⲏⲣ ⲉⲡⲱⲓ ⲡⲉϫⲉϥ ϫⲉⲟ░
+6. ⲁⲓϯ ⲙⲛⲧϣⲙⲟⲩⲛ ⲛⲣⲧⲟⲃ ⲛⲁⲕ ⲉϣⲱⲡⲉ ⲅ̣ⲁ̣ⲣ̣
+7. ⲕⲟⲩⲱϣ ⲉϣⲓⲛⲉ ⲛⲥⲁⲫⲁⲗⲙ̣ⲉϩⲉ ⲟⲩ
+8. ⲁ̣ϥⲧⲁⲗⲁⲩ ⲉⲡⲙⲟⲟⲩ ⲛⲁⲛ ⲕⲟⲩⲉϣ░
+9. ⲧⲁⲗⲁ.2 ⲟⲛ ⲉⲛⲕⲁϫ.1 ⲁⲩⲉⲛⲡ̣░
+10. ⲛⲅϯⲧⲉⲩϩ ?
+v.
+11. ⲁⲣⲓ ⲧⲡⲁⲣⲁⲕⲗⲏⲥ[ⲓⲥ░] [.?]
+12. (ⲛⲅ[ϯ]ⲟϩⲟⲗⲟⲕ( )) ϩ?░
+13. ⲛ ? ? ? ░
+14. ⲉⲛϩⲏⲧϥ ⲁⲩⲱ ⲉⲓⲥ ⲡϣⲁⲉ ⲙ░
+15. ⲁϥϩⲱⲛ 

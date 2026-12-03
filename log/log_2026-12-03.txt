@@ -1,0 +1,31 @@
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-03T14:16:18 oCrum_130+132+133_2026-04-03.txt
+Edition number jumps from 130 to 132; no missing heading was invented.
+130: layout=wysiwyg, lines=13
+132: layout=wysiwyg, lines=31
+133: layout=wysiwyg, lines=17
+130
+1. ϯ ⲥⲙⲟⲩ ⲉⲣⲟⲓ
+2. [ⲁ]ⲣⲓ ⲧⲁⲅⲁⲡⲏ ⲡⲁϫⲟⲉⲓⲥ ⲛⲓⲱⲧ
+3. ░ⲉ̣ ϩⲛⲛⲉⲕϣⲗⲏⲗ ⲉⲧⲟⲩⲁⲃ ϣⲁ
+4. (░ⲉⲗⲁⲕ( )) ⲛⲅⲛⲟⲓ ⲧⲁⲡⲙⲁⲕⲁⲣⲓⲟⲥ
+5. ░ⲉ̣ϩⲁⲡ ⲙⲛⲧⲉϥⲥϩⲓⲙⲉ
+6. ░ⲡϩⲁⲡ ϫⲉⲥⲁⲱⲣⲕ ⲛⲁⲓ
+7. ░ⲁⲓ ⲙⲡⲉϣϭⲙϭⲟⲙ ⲛⲁⲣⲉ̣
+8. ░ⲣϫⲟϥ ϫⲉⲣⲁϫⲉⲓⲟⲩ
+9. ░ⲧϫⲱ ⲉϩⲣⲏⲓ ⲉⲧⲛⲏⲟⲩ
+10. ░ⲱ̣ϣ ⲛⲧⲁϫⲓⲧϥ
+11. ░ϣ ⲛⲁⲥ ⲧⲛⲛ.1
+12. ░ⲥ̣ ⲛⲓⲱⲧ
+13. ░ *stauros*
+
+132
+1. ░ⲕⲁⲧⲁ ⲥⲙⲟⲧ ⲛⲓⲙ ⲁⲗ̣░
+2. (░ϣⲉ( )) ⲉⲃⲓⲕⲧⲱⲣ ⲡⲉⲓ̣ⲉ.1ⲉ .1
+3. *stauros* *stauros* *stauros*
+4. ░ⲉⲓⲙⲏⲣⲟⲥ ⲛⲏⲓ ⲛⲁⲃⲣⲁ
+5. ░ⲕⲁⲫⲟ︤ⲩ

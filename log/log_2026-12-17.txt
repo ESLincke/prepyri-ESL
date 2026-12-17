@@ -82,3 +82,42 @@ Current Version:
 12. [ⲉⲓ]ⲧ̣ⲙ̣ⲉⲓ ? ⲁⲣⲓⲧⲁⲅⲁⲡⲏ ⲉϣⲱⲡⲉ ϭⲟⲩⲱ
 13. ϣⲉ ⲉⲧⲣⲁⲃⲱⲕ ⲡⲓⲱ ⲉⲫⲟⲓ ϫⲁⲟⲩ ⲛⲁⲓ
 14. ? ⲓ̣ⲟⲛⲕ.1ⲁ
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-17T13:13:56 oCrum_238-248+250_2026-12-17.txt
+Ambiguous number 250 retained as a counter; use edition_numbers if it is a heading.
+238: layout=wysiwyg, lines=8
+239: layout=wysiwyg, lines=16
+240: layout=wysiwyg, lines=14
+241: layout=wysiwyg, lines=12
+242: layout=wysiwyg, lines=10
+243: layout=wysiwyg, lines=19
+244: layout=wysiwyg, lines=21
+245: layout=wysiwyg, lines=13
+246: layout=wysiwyg, lines=14
+247: layout=wysiwyg, lines=7
+248: layout=wysiwyg, lines=20
+238
+1. ░ ⲛⲓⲱⲥⲏⲫ░
+2. ░ⲥⲉⲛⲉⲇⲱⲙ ⲡϣⲏⲣⲉ ?
+3. ░ⲱ̣ⲙⲱⲛ ⲡⲣⲙϫⲓⲙⲏ
+4. ░ⲛ̣ⲏⲕ ⲙⲁⲁⲃⲉ ⲙⲛϯ
+5. ░ⲣ̣ⲡ ⲛⲧⲁⲧⲁⲁⲩ̣ ⲛⲁⲕ
+6. ░ⲛⲡϣⲁ ⲛⲕⲁⲣⲁⲕⲟⲥ
+7. ░ⲕⲕ̣ⲱ ⲙⲡϫⲟⲉⲓⲥ ?
+8. ░ⲧⲁⲧⲱ̣ ?
+
+239
+1. *rho-cross* ϣⲟⲣⲡ ⲙⲉⲛ ⲙⲡϣⲁ
+2. ϫⲉ ϯϣⲓⲛⲉ ⲉⲧⲉⲧⲛ
+3. ⲙⲛⲧⲥⲟⲛ ⲉⲧⲛⲁⲛⲟⲩⲥ
+4. ϩⲙⲡϫⲱⲕ ⲧⲏⲣϥ ⲛⲧⲁⲯⲩⲭⲏ
+5. ⲉⲓⲥ ⲟⲩⲙⲁⲁϫⲉ ⲙⲛⲟⲩϩⲁⲧⲗ̣ⲁ̣.1ⲛ
+6. ⲧⲉϣ ⲁⲓⲧⲙⲛⲟⲟⲩⲥ ⲛⲏⲧⲛ ⲛⲧⲟⲟⲧϥ
+7. ⲙⲡⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲁⲩⲱ ⲟⲛ ⲉⲧⲃⲉ
+8. ⲡⲧⲱϣ ⲛⲛϩⲃⲁⲥ ⲁⲓϫⲟⲟⲥ ⲙⲡⲣⲱ
+9. ⲙⲉ ⲡⲉϫⲁϥ ϫⲉϯⲛⲁⲃⲓⲧϥ ⲁⲣⲓ ⲧⲁ
+10. ⲅⲁⲡⲏ ⲛⲧⲉⲧⲛⲥⲕⲩⲗ

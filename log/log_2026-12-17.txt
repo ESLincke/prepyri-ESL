@@ -265,3 +265,39 @@ Ambiguous number 279 retained as a counter; use edition_numbers if it is a headi
 7. ░ⲁⲩⲝⲁⲛⲉ ⲣⲛ̣
 8. ░ⲭⲁⲣⲓⲥ ⲛ
 9. 
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-17T16:59:50 oCrum_273-279_2026-12-17.txt
+273: layout=wysiwyg, lines=11
+274: layout=wysiwyg, lines=9
+275: layout=wysiwyg, lines=12
+276: layout=wysiwyg, lines=17
+277: layout=wysiwyg, lines=8
+278: layout=wysiwyg, lines=23
+279: layout=wysiwyg, lines=13
+273
+1. ░ⲣ░
+2. (░( ))ⲛⲧⲉⲧⲛϣ░
+3. ⲛⲛⲣⲱⲙⲉ ⲙⲛⲛ[ⲧ]
+4. ⲃⲛⲟⲟⲩⲉ ⲛⲧⲉⲡⲛⲟ
+5. ⲩⲧⲉ ⲛⲁϩⲙⲛ ⲉⲛϭⲟⲣ
+6. ϭⲥ ⲙⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲙⲛ
+7. ⲧⲉⲡⲓⲃⲟⲗⲏ ⲛⲛⲣⲱⲙⲉ
+8. ⲁⲩⲱ ⲉⲣⲟⲩⲛⲁ ⲙⲛⲥⲉ̣░
+9. ⲕⲏ̣ⲛ ⲛⲁⲉⲓⲟⲧⲉ ⲉⲧⲟⲩ
+10. ⲁⲁⲃ ⲡⲉⲓϣⲏⲣⲏ ⲉⲗⲁ
+11. (ⲭ( ))
+
+274
+1. ⲁⲣⲓ ⲡⲁⲙⲉⲉⲩⲉ ϩⲙⲡϥⲓ ⲉϩⲣⲁ[ⲓ ⲛ]
+2. ⲛⲉⲧⲛϭⲓϫ ⲉⲧⲟⲩⲁⲁⲃ ⲁⲛⲟⲕ ⲡⲉ̣
+3. (ⲉⲗⲁⲭ( )) ⲛⲣⲉϥⲣⲛⲟⲃⲉ [ⲙ]ⲱⲩⲥⲏⲥ
+4. ⲛⲁⲉⲓⲟⲧⲉ ⲉⲧⲟⲩ[ⲁⲁⲃ ⲁ]ⲡⲁ ϩⲏⲗⲉⲓ
+5. ⲁⲥ (ⲡⲣⲟⲥⲉⲥⲧ( )) ⲙⲛⲁⲡⲁ.3ⲧ̣ⲱ̣
+6. ⲛⲓⲟⲥ.3 ⲙⲛⲭⲱⲗⲟ ░
+7. ░ⲁⲩⲝⲁⲛⲉ ⲣⲛ̣
+8. ░ⲭⲁⲣⲓⲥ ⲛ
+9. 

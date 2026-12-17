@@ -52,3 +52,33 @@ Current Version:
 12. [ⲉⲓ]ⲧ̣ⲙ̣ⲉⲓ ? ⲁⲣⲓⲧⲁⲅⲁⲡⲏ ⲉϣⲱⲡⲉ ϭⲟⲩⲱ
 13. ϣⲉ ⲉⲧⲣⲁⲃⲱⲕ ⲡⲓⲱ ⲉⲫⲟⲓ ϫⲁⲟⲩ ⲛⲁⲓ
 14. ? ⲓ̣ⲟⲛⲕ.1ⲁ
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-17T13:09:11 oCrum_229-237_2026-12-17.txt
+229: layout=wysiwyg, lines=15
+230: layout=wysiwyg, lines=14
+231: layout=wysiwyg, lines=9
+232: layout=wysiwyg, lines=11
+233: layout=wysiwyg, lines=7
+234: layout=wysiwyg, lines=13
+235: layout=wysiwyg, lines=12
+236: layout=wysiwyg, lines=14
+237: layout=wysiwyg, lines=9
+229
+1. ϩⲁⲑⲏ
+2. ⲙⲉⲛ ⲛϩⲱⲃ ⲛⲓⲙ ⲧⲓⲡⲣⲟⲥ
+3. ⲕⲩⲛⲉⲓ ⲛⲧⲉⲧⲛϩⲁⲅⲓⲱⲥⲏⲛⲉ
+4. ⲛⲁⲓⲁⲧⲉ ⲉⲧⲥⲙⲁⲙⲁⲧ ⲕⲁⲧⲁ ⲡⲛⲟⲩ
+5. ⲧⲉ ⲉⲡⲉⲓⲇⲏ ⲁⲕⲧⲛⲛⲁⲟⲩ ⲛⲁⲓ ⲉⲧⲃ̣ⲉ̣
+6. ⲡⲕⲁⲙⲟⲩⲗ ϯⲛⲟⲩ ⲉⲓⲥ ϩⲏⲧⲉ ⲁ[ⲛⲟⲛ]
+7. ⲡⲁⲩⲗⲟⲥ ⲙⲛⲕⲟⲩⲗⲟⲩⲧⲉ ⲉⲥϩⲁⲓ ⲛⲁⲁ̣ⲡ̣
+8. .1ⲧ̣ⲓⲁ ⲙⲛⲃⲁⲥⲓⲗⲉⲩⲥ ϫⲉⲃⲱⲗ ⲡϣⲧⲱⲣⲉ
+9. ⲛⲡⲕⲁⲙⲟⲩⲗ ⲉⲃⲟⲗ ϫⲉⲉⲙ̣ⲉⲩⲡⲁ̣ ?
+10. ⲙⲙⲟϥ ⲛⲕⲟⲩⲥⲟⲡ̣ ⲉⲓϣⲁⲛⲣⲛ̣ⲡⲧⲱ.2
+11. ϯⲛⲏⲟⲩ ⲉⲣⲏⲥ ⲧⲉ ⲛⲧⲁⲕⲛⲧⲕ ⲉϣⲱⲡⲉ
+12. [ⲉⲓ]ⲧ̣ⲙ̣ⲉⲓ ? ⲁⲣⲓⲧⲁⲅⲁⲡⲏ ⲉϣⲱⲡⲉ ϭⲟⲩⲱ
+13. ϣⲉ ⲉⲧⲣⲁⲃⲱⲕ ⲡⲓⲱ ⲉⲫⲟⲓ ϫⲁⲟⲩ ⲛⲁⲓ
+14. ? ⲓ̣ⲟⲛⲕ.1ⲁ

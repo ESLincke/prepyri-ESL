@@ -160,3 +160,28 @@ Ambiguous number 250 retained as a counter; use edition_numbers if it is a headi
 8. ⲡⲧⲱϣ ⲛⲛϩⲃⲁⲥ ⲁⲓϫⲟⲟⲥ ⲙⲡⲣⲱ
 9. ⲙⲉ ⲡⲉϫⲁϥ ϫⲉϯⲛⲁⲃⲓⲧϥ ⲁⲣⲓ ⲧⲁ
 10. ⲅⲁⲡⲏ ⲛⲧⲉⲧⲛⲥⲕⲩⲗ
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-17T14:17:52 oCrum_252-259_2026-12-17.txt
+252: layout=wysiwyg, lines=23
+253: layout=wysiwyg, lines=17
+254: layout=wysiwyg, lines=27
+255: layout=wysiwyg, lines=15
+256: layout=wysiwyg, lines=13
+257: layout=wysiwyg, lines=17
+258: layout=wysiwyg, lines=18
+259: layout=wysiwyg, lines=11
+252
+1. *rho-cross* ϣⲟⲣⲡ ⲙⲉⲛ ϯⲁⲥⲡⲁⲍⲉ ⲛⲧⲉⲧ̣ⲛ̣
+2. ⲙⲛⲧⲣⲉϥϣⲙϣⲉⲛⲟⲩⲧⲉ ⲛⲉⲓⲱⲧ ⲉⲧⲧⲁⲉⲓⲏⲩ
+3. ϣⲁⲛⲧⲉⲡϫⲟⲉⲓⲥ ⲁⲁⲧ ⲛⲙⲡϣⲁ ⲙⲡⲉⲧⲛⲁⲥⲡⲁⲥⲙⲟⲥ
+4. ⲉⲧ[ⲟⲩ]ⲁⲁⲃ ⲉⲓⲥ ⲡϫⲱⲱⲙⲉ ⲁⲓⲧⲛⲛⲟⲟⲩϥ ⲛⲧⲟⲟⲧϥ ⲛ
+5. [ⲁⲡ]ⲁ ⲯⲁⲧⲏⲥ ⲁⲣⲓ ⲧⲁⲅⲁⲡⲏ ⲕⲱ ⲛⲁⲓ ⲉⲃⲟⲗ ϫⲉⲁⲓⲁⲙⲉⲗⲉⲓ
+6. ░ⲁ̣ⲣ ⲁⲓϫⲟⲕϥ ⲉⲃⲟⲗ ⲉⲓⲥ ⲟⲩⲛⲟϭ ⲛⲟⲩⲟⲉⲓϣ ⲁⲗⲗⲁ
+7. ░ⲣⲱⲙⲉ ⲉϥⲛⲁⲣⲟⲉⲓⲥ ⲉⲣⲟϥ̣ ⲛⲧⲁⲧⲛⲛⲟⲟⲩϥ ⲁⲩⲱ
+8. ░ⲁⲁⲣⲕⲉⲓ ⲉⲧ░ⲉⲓ ⲛⲧⲁⲁⲡⲁⲛⲧⲁ ⲉⲧⲉⲧⲛⲙⲛⲧⲉⲓ
+9. [ⲱⲧ]   ░ⲉⲓ ⲉⲃⲟⲗ ϫⲉⲁⲓϫⲓ̣ ⲧⲟⲟⲧϥ ⲛⲟⲩⲣⲱ
+10. [.?][░ⲥ]ⲡⲟⲩⲇⲁⲍⲉ ⲉⲧⲁⲁⲩ ⲛⲁϥ ⲙ

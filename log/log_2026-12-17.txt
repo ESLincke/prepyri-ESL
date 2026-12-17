@@ -361,3 +361,43 @@ sic ⳨ ⲉⲡⲉⲓⲇⲏ ⲁⲕϫ̣░
 2. ϯⲛⲁⲃⲟⲕⲕ ϩⲓⲃⲟⲗ ⲛⲡϣⲁ ⲙⲛⲛⲥⲱⲥ ⲁϥϣⲱⲛⲉ░
 3. ϭⲛⲡⲉϥϣⲓⲛⲉ ⲛⲁϣⲟⲙⲛⲧ ⲛⲥⲟⲡ ⲙⲡⲉⲧⲉϥ░
 4. ⲛⲁⲓ ⲉⲥⲛⲁⲩ ⲉⲣⲟ
+
+Current Version:
+	0.2.0-beta Pre-Papyri with extension Prep-Ryli
+	19/11/2026
+	Corvin Ziegeler & Eliese-Sophia Lincke
+2026-12-17T19:59:51 oCrum_292-303_2026-12-17.txt
+292: layout=wysiwyg, lines=14
+293: layout=wysiwyg, lines=17
+294: layout=wysiwyg, lines=24
+295: layout=wysiwyg, lines=17
+296: layout=wysiwyg, lines=23
+297: layout=wysiwyg, lines=18
+298: layout=wysiwyg, lines=10
+299: layout=wysiwyg, lines=15
+300: layout=wysiwyg, lines=13
+301: layout=wysiwyg, lines=17
+302: layout=wysiwyg, lines=18
+303: layout=wysiwyg, lines=15
+292
+1. *rho-cross* ϩⲙⲡⲣⲁⲛ ⲙ
+2. ⲡⲛⲟⲩⲧⲉ ⲛϣⲟⲣⲡ
+3. ⲁⲛⲟⲛ ⲛⲉⲥⲛⲏⲩ ⲛⲑⲁ
+4. ⲅⲓⲁ ⲙⲁⲣⲓⲁ ⲉⲛⲥϩⲁⲓ ⲛ
+5. ⲛⲉⲥⲛⲏⲩ ⲛⲑⲁⲅⲓⲁ ⲛⲕⲁⲑⲟ
+6. ⲗⲓⲕⲏ ⲉⲧⲃⲉⲡϩⲱⲣ ⲉⲛⲧⲁⲧⲉ
+7. ⲧⲛⲛⲧϥ ⲛⲁⲛ ⲉⲛⲙⲟⲩϣⲧ
+8. ⲙⲡⲉϥϣⲁϫⲉ ⲉⲧⲃⲉⲡⲥⲟⲛ ⲛⲧⲁϥ
+9. ϫⲟⲟϥ ϫⲉⲁⲩⲙⲓⲥⲉ ⲛⲟⲩⲗⲟⲩⲧ
+10. ⲛⲁⲡⲥⲟⲛ ⲁⲛⲕⲁ ⲡⲉⲡⲣⲟⲥⲧⲓ
+11. ⲙⲱⲛ ⲉⲡⲉⲥ ?░  ░ϥⲙ
+12. ⲙⲁⲃⲯⲓⲧⲉ░
+13. ⲧⲟⲗⲙⲁ░
+14. ⲙ░
+
+293
+1. [.?][*stauros*░  ░ϣ]ⲓⲛⲉ ⲉⲧⲉ
+2. ░  ░ⲡϫⲟⲉⲓⲥ ⲉϥⲉ
+3. [.?][ⲥⲙⲟⲩ░  ░ⲁ]ⲩⲱ ⲛϥⲁⲩⲝⲁⲛⲉ
+4. ⲙⲙⲱ[ⲧⲛ ⲕⲁ]ⲧⲁ ⲑⲉ ⲛⲧⲁⲧⲉ
+5. ⲧⲛⲥϩ̣[ⲁ
